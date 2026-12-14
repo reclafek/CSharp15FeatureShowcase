@@ -1,60 +1,42 @@
-\# C# 15 Feature Showcase
+# C# 15 Feature Showcase
 
+Practical examples of selected **C# 15 language features**, implemented as independent .NET console applications.
 
+Each project focuses on one feature and provides a minimal, runnable example.
 
-A collection of small, independent console applications demonstrating selected language features introduced in C# 15.
+## Requirements
 
+- .NET 11 SDK
+- Visual Studio 2026 or another compatible .NET development environment
 
+## Implemented Features
 
-Each feature is implemented in a separate project to keep the examples focused, easy to understand, and runnable independently.
+### 01 – Union Types
 
+**Project:** `01-Unions`
 
+Demonstrates union types through a payment authorization example with three possible outcomes:
 
-\## Requirements
+- `Approved` – payment successfully authorized.
+- `Declined` – payment rejected.
+- `RequiresThreeDs` – additional 3D Secure authentication required.
 
+The example demonstrates:
+- Defining a union type with explicitly declared alternatives.
+- Returning a union type from a method.
+- Pattern matching with `switch` expressions.
+- Mapping union alternatives to HTTP responses.
 
+## Running the Examples
 
-\- .NET 11 SDK
+Open `CSharp15FeatureShowcase.slnx` in Visual Studio, select the desired project as the startup project, and run it.
 
-\- Visual Studio 2026 or compatible .NET development environment
-
-
-
-\## Projects
-
-
-
-| Project | Feature | Description |
-
-|---|---|---|
-
-| `01-Unions` | Union Types | Demonstrates union types with three possible payment authorization outcomes. |
-
-
-
-\## Running the Examples
-
-
-
-Open `CSharp15FeatureShowcase.slnx` in Visual Studio or navigate to an individual project directory and run:
-
-
+Alternatively, navigate to the project directory and execute:
 
 ```bash
-
 dotnet run
-
 ```
 
+## Purpose
 
-
-Each project is independent and can be executed separately.
-
-
-
-\## Purpose
-
-
-
-The goal of this repository is to provide practical, minimal examples that make selected C# 15 language features easier to understand.
-
+This repository is a practical reference for exploring modern C# language features through small, focused examples.
