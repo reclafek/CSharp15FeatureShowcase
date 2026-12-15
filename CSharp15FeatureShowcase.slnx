@@ -1,3 +1,10 @@
 <Solution>
-  <Project Path="01-Unions/01-Unions.csproj" />
+  <Folder Name="/01-Unions/">
+    <Project Path="01-Unions/Unions.After/Unions.After.csproj" />
+    <Project Path="01-Unions/Unions.Before/Unions.Before.csproj" />
+  </Folder>
+  <Folder Name="/02-Closed/">
+    <Project Path="02-Closed/Closed.After/Closed.After.csproj" Id="de0c2fe4-b9b2-4ee0-89ef-13bb63a1bd14" />
+    <Project Path="02-Closed/Closed.Before/Closed.Before.csproj" Id="687c3ebf-9b65-4acc-8f45-95b267b6968f" />
+  </Folder>
 </Solution>

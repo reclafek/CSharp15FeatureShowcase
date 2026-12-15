@@ -27,6 +27,23 @@ The example demonstrates:
 - Pattern matching with `switch` expressions.
 - Mapping union alternatives to HTTP responses.
 
+### 02 – Closed Hierarchies
+
+**Project:** `02-ClosedHierarchies`
+
+Demonstrates closed class hierarchies through a subscription management example with four possible states:
+
+- `Trial` – subscription is in a trial period.
+- `Active` – subscription is active.
+- `PastDue` – payment is overdue.
+- `Cancelled` – subscription has been cancelled.
+
+The example demonstrates:
+- Defining a closed base record.
+- Restricting direct derived types.
+- Using exhaustive pattern matching with `switch` expressions.
+- Implementing different business actions and customer messages for each state.
+
 ## Running the Examples
 
 Open `CSharp15FeatureShowcase.slnx` in Visual Studio, select the desired project as the startup project, and run it.
