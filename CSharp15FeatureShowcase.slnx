@@ -11,4 +11,8 @@
     <Project Path="03-Collection-With/CollectionWith.After/CollectionWith.After.csproj" Id="3c4c39bd-d746-41c4-a499-8d61af392690" />
     <Project Path="03-Collection-With/CollectionWith.Before/CollectionWith.Before.csproj" Id="86f11e24-07ec-42a4-88b8-e69e9e7079fc" />
   </Folder>
+  <Folder Name="/04-Labeled-Jumps/">
+    <Project Path="04-Labeled-Jumps/LabeledJumps.After/LabeledJumps.After.csproj" Id="d45b254e-d5ea-4374-a4ca-46ef8fcf8fab" />
+    <Project Path="04-Labeled-Jumps/LabeledJumps.Before/LabeledJumps.Before.csproj" Id="d373e4e1-1ca5-4d25-ac61-34da4ad7baf5" />
+  </Folder>
 </Solution>

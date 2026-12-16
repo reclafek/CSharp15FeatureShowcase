@@ -56,6 +56,18 @@ The examples demonstrate:
 - Using spread elements (`..`) to combine data from multiple collections.
 - Handling case-insensitive role matching in an authorization scenario.
 
+### 04 – Labeled Jumps
+
+**Project:** `04-LabeledJumps`
+
+Demonstrates labeled `break` and `continue` statements through a CSV import example with nested loops.
+
+The example demonstrates:
+- Assigning a label to an outer `foreach` loop.
+- Using `continue` with a label to skip the current file and move to the next one.
+- Using `break` with a label to exit a specific outer loop from inside a nested loop.
+- Controlling a multi-level loop flow without additional Boolean flags.
+
 ## Running the Examples
 
 Open `CSharp15FeatureShowcase.slnx` in Visual Studio, select the desired project as the startup project, and run it.
