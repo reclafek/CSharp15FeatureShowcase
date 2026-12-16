@@ -7,4 +7,8 @@
     <Project Path="02-Closed/Closed.After/Closed.After.csproj" Id="de0c2fe4-b9b2-4ee0-89ef-13bb63a1bd14" />
     <Project Path="02-Closed/Closed.Before/Closed.Before.csproj" Id="687c3ebf-9b65-4acc-8f45-95b267b6968f" />
   </Folder>
+  <Folder Name="/03-Collection-With/">
+    <Project Path="03-Collection-With/CollectionWith.After/CollectionWith.After.csproj" Id="3c4c39bd-d746-41c4-a499-8d61af392690" />
+    <Project Path="03-Collection-With/CollectionWith.Before/CollectionWith.Before.csproj" Id="86f11e24-07ec-42a4-88b8-e69e9e7079fc" />
+  </Folder>
 </Solution>

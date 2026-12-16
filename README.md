@@ -44,6 +44,18 @@ The example demonstrates:
 - Using exhaustive pattern matching with `switch` expressions.
 - Implementing different business actions and customer messages for each state.
 
+### 03 – Collection Expression Arguments
+
+**Project:** `03-CollectionWith`
+
+Demonstrates C# 15 collection expression arguments using the `with(...)` syntax to configure collections during their creation.
+
+The examples demonstrate:
+- Setting the initial capacity of a `List<T>` to reduce unnecessary resizing of its internal array.
+- Configuring a `HashSet<T>` with `StringComparer.OrdinalIgnoreCase`.
+- Using spread elements (`..`) to combine data from multiple collections.
+- Handling case-insensitive role matching in an authorization scenario.
+
 ## Running the Examples
 
 Open `CSharp15FeatureShowcase.slnx` in Visual Studio, select the desired project as the startup project, and run it.
