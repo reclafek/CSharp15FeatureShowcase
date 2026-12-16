@@ -15,4 +15,8 @@
     <Project Path="04-Labeled-Jumps/LabeledJumps.After/LabeledJumps.After.csproj" Id="d45b254e-d5ea-4374-a4ca-46ef8fcf8fab" />
     <Project Path="04-Labeled-Jumps/LabeledJumps.Before/LabeledJumps.Before.csproj" Id="d373e4e1-1ca5-4d25-ac61-34da4ad7baf5" />
   </Folder>
+  <Folder Name="/05-Extension-Indexer/">
+    <Project Path="05-Extension-Indexer/ExtensionIndexer.After/ExtensionIndexer.After.csproj" Id="edafc130-6dc7-4f89-b5c2-9395b48aff63" />
+    <Project Path="05-Extension-Indexer/ExtensionIndexer.Before/ExtensionIndexer.Before.csproj" Id="469d57b7-f063-4f21-8d0e-6b065de38a36" />
+  </Folder>
 </Solution>

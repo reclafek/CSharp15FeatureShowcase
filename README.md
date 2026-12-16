@@ -48,7 +48,7 @@ The example demonstrates:
 
 **Project:** `03-CollectionWith`
 
-Demonstrates C# 15 collection expression arguments using the `with(...)` syntax to configure collections during their creation.
+Demonstrates C# 15 collection expression arguments using the `with(...)` syntax to configure collections during their creation, for example by specifying a comparer or initial capacity.
 
 The examples demonstrate:
 - Setting the initial capacity of a `List<T>` to reduce unnecessary resizing of its internal array.
@@ -67,6 +67,18 @@ The example demonstrates:
 - Using `continue` with a label to skip the current file and move to the next one.
 - Using `break` with a label to exit a specific outer loop from inside a nested loop.
 - Controlling a multi-level loop flow without additional Boolean flags.
+
+### 05 – Extension Indexers
+
+**Project:** `05-ExtensionIndexer`
+
+Demonstrates C# 15 extension indexers by adding indexer access to the existing `ClaimsPrincipal` class without modifying its source code.
+
+The example demonstrates:
+- Defining an extension indexer using the `extension` block.
+- Accessing user claims with indexer syntax (`user[claimType]`).
+- Simplifying claim retrieval compared to repeated `FindFirst()` calls.
+- Returning nullable values when a claim does not exist.
 
 ## Running the Examples
 
